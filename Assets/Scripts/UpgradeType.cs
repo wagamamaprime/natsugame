@@ -1,0 +1,20 @@
+public enum UpgradeType
+{
+    CreamPower,
+    MilkPower,
+    MaxStack,
+    ScoreBonus,
+    CoinBonus,
+    AutoSweet,
+    AutoDrink,
+    CakePower,
+    CookiePower,
+    PafePower,
+    SemuraPower,
+    RamunePower,
+    CreamXPower,
+    CakeXPower,
+    CookieXPower,
+    PafeXPower,
+    SemuraXPower
+}
